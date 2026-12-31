@@ -5,8 +5,8 @@ let longitudeAtual = "";
 
 const precos = {
 
-basica: 12.99,
-media: 15.99,
+basica: 13.99,
+media: 17.99,
 premium: 20.99
 
 };
